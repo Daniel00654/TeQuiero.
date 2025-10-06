@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>❤️❤️❤️❤️</title>
+<link rel="stylesheet" href="index.css">
+<link rel="icon" href="heart.ico" type="image/x-icon"/>
+</head>
+<body>
+
+  <!-- Tarjeta 1 -->
+  <div class="mensaje esquina top-left" onclick="abrirMensaje(this)">
+    <div class="cerrado">💌 Click para abrir 💌</div>
+    <div class="contenido">
+      <p>🌹 Eres mi calma en medio del ruido,  
+         mi refugio cuando el mundo pesa,  
+         la razón por la que sonrío sin motivo. ❤️</p>
+    </div>
+  </div>
+
+  <!-- Tarjeta 2 -->
+  <div class="mensaje esquina top-right" onclick="abrirMensaje(this)">
+    <div class="cerrado">💌 Click para abrir 💌</div>
+    <div class="contenido">
+      <p>💫 Desde que llegaste,  
+         todo tiene color,  
+         hasta los días grises  
+         parecen abrazos tuyos. 🌙</p>
+    </div>
+  </div>
+
+  <!-- Tarjeta 3 -->
+  <div class="mensaje esquina bottom-left" onclick="abrirMensaje(this)">
+    <div class="cerrado">💌 Click para abrir 💌</div>
+    <div class="contenido">
+      <p>🔥 Tu risa es magia,  
+         tu voz, melodía,  
+         y tu amor…  
+         mi lugar favorito. ❤️</p>
+    </div>
+  </div>
+
+  <!-- Tarjeta 4 -->
+  <div class="mensaje esquina bottom-right" onclick="abrirMensaje(this)">
+    <div class="cerrado">💌 Click para abrir 💌</div>
+    <div class="contenido">
+      <p>🌻 Si el destino me diera  
+         mil caminos,  
+         en todos elegiría  
+         encontrarte otra vez. 💕</p>
+    </div>
+  </div>
+
+  <!-- Corazones flotando -->
+  <div class="heart" style="left: 5%; animation-duration:5s;"></div>
+  <div class="heart" style="left: 15%; animation-duration:7s;"></div>
+  <div class="heart" style="left: 25%; animation-duration:10s;"></div>
+  <div class="heart" style="left: 35%; animation-duration:8s;"></div>
+  <div class="heart" style="left: 45%; animation-duration:5.5s;"></div>
+  <div class="heart" style="left: 55%; animation-duration:11s;"></div>
+  <div class="heart" style="left: 65%; animation-duration:7.5s;"></div>
+  <div class="heart" style="left: 75%; animation-duration:6s;"></div>
+  <div class="heart" style="left: 85%; animation-duration:9s;"></div>
+  <div class="heart" style="left: 95%; animation-duration:14s;"></div>
+
+  <div class="corona" style="left: 5%; animation-duration: 7s;"></div>
+  <div class="corona" style="right: 15%; animation-duration: 8s;"></div>
+  <div class="corona" style="left: 25%; animation-duration: 9s;"></div>
+  <div class="corona" style="right: 35%; animation-duration: 10s;"></div>
+  <div class="corona" style="left: 45%; animation-duration: 11s;"></div>
+  <div class="corona" style="right: 55%; animation-duration: 12s;"></div>
+  <div class="corona" style="left: 65%; animation-duration: 13s;"></div>
+  <div class="corona" style="right: 75%; animation-duration: 14s;"></div>
+
+ <!-- ⭐ Sistema de puntuación -->
+<div class="rating-container">
+  <h2>🌟 Valora esta página 🌟</h2>
+  <div class="stars">
+    <span class="star" data-value="1">★</span>
+    <span class="star" data-value="2">★</span>
+    <span class="star" data-value="3">★</span>
+    <span class="star" data-value="4">★</span>
+    <span class="star" data-value="5">★</span>
+  </div>
+  <p id="resultado">Cargando puntuación...</p>
+</div>
+
+  <script>
+function abrirMensaje(el) {
+  // Cerrar cualquier otra tarjeta abierta
+  const abiertas = document.querySelectorAll('.esquina.abierto');
+  abiertas.forEach(tarjeta => {
+    if (tarjeta !== el) {
+      tarjeta.classList.remove('abierto');
+    }
+  });
+
+  // Alternar la tarjeta clickeada
+  el.classList.toggle('abierto');
+}
+</script>
+
+<script src="index.js"></script>
+
+</body>
+</html>
+
+
+
